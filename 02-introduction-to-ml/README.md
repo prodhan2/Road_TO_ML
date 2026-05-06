@@ -1,0 +1,139 @@
+# Phase 2: Introduction to Machine Learning
+
+Understand what machine learning is, how it works, and the different types of ML problems.
+
+##  What You'll Learn
+
+- What is Machine Learning?
+- Types of Machine Learning
+- ML Workflow and Best Practices
+- Real-world Applications
+
+##  Topics Covered
+
+### What is Machine Learning?
+- Definition and Core Concepts
+- Difference from Traditional Programming
+- Why Machine Learning Matters
+- History and Evolution
+
+### Types of Machine Learning
+
+#### 1. Supervised Learning
+- Learning from labeled data
+- Regression vs Classification
+- Examples: Predicting house prices, spam detection
+
+#### 2. Unsupervised Learning
+- Learning from unlabeled data
+- Clustering and Dimensionality Reduction
+- Examples: Customer segmentation, anomaly detection
+
+#### 3. Reinforcement Learning
+- Learning through interaction
+- Reward-based learning
+- Examples: Game playing, robotics
+
+### Machine Learning Workflow
+
+1. **Problem Definition**: Understand the business problem
+2. **Data Collection**: Gather relevant data
+3. **Data Preparation**: Clean and preprocess data
+4. **Feature Engineering**: Create meaningful features
+5. **Model Selection**: Choose appropriate algorithms
+6. **Training**: Train the model on data
+7. **Evaluation**: Assess model performance
+8. **Deployment**: Put model into production
+9. **Monitoring**: Track model performance over time
+
+### Best Practices
+
+- Start with simple models
+- Use appropriate evaluation metrics
+- Avoid data leakage
+- Split data properly (train/validation/test)
+- Document everything
+- Version control your code and data
+
+**[Complete Detailed Guide →](introduction-to-ml.md)**
+
+### Additional Resources
+
+- **[ML Terminology Reference](ml-terminology.md)** - Comprehensive glossary of ML terms with examples
+- **[Problem Identification & Algorithm Selection](problem-identification-algorithm-selection.md)** - Guide to identifying ML problems and choosing algorithms
+- **[Your First ML Project Tutorial](first-ml-project-tutorial.md)** - Step-by-step walkthrough building an Iris classifier
+- **[Common Pitfalls & Best Practices](common-pitfalls-best-practices.md)** - Avoid mistakes and follow best practices
+- **[Advanced Introduction to ML Topics](introduction-to-ml-advanced-topics.md)** - Advanced ML workflow patterns, system design principles, data-centric vs model-centric approaches, ML project management, and production considerations
+- **[Introduction to ML Quick Reference](introduction-to-ml-quick-reference.md)** - Quick lookup guide for algorithm selection, ML workflow checklist, problem type identification, terminology, and common patterns
+
+##  Learning Objectives
+
+By the end of this module, you should be able to:
+- Explain what machine learning is and when to use it
+- Distinguish between different types of ML (Supervised, Unsupervised, Reinforcement)
+- Understand the complete ML workflow from problem to deployment
+- Identify which type of ML to use for a given problem
+- Select appropriate algorithms for different scenarios
+- Build your first ML model from scratch
+- Understand common ML terminology
+- Avoid common pitfalls and follow best practices
+
+##  Exercises
+
+1. **Identify ML Problem Types**: Classify real-world scenarios (regression/classification/clustering)
+2. **Design ML Workflow**: Create workflow for a given business problem
+3. **Build First Model**: Complete the [First ML Project Tutorial](first-ml-project-tutorial.md)
+4. **Algorithm Selection**: Use the [Algorithm Selection Guide](problem-identification-algorithm-selection.md) to choose algorithms for different problems
+5. **Terminology Quiz**: Test your understanding using the [ML Terminology Reference](ml-terminology.md)
+
+##  Key Concepts
+
+- **Training Data**: Data used to teach the model
+- **Testing Data**: Data used to evaluate the model
+- **Features**: Input variables
+- **Labels/Targets**: Output variables (for supervised learning)
+- **Model**: The learned function that makes predictions
+- **Overfitting**: Model memorizes training data, performs poorly on new data
+- **Underfitting**: Model is too simple, can't capture patterns
+
+## Documentation & Learning Resources
+
+**Official Documentation:**
+- [Scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
+- [Scikit-learn API Reference](https://scikit-learn.org/stable/modules/classes.html)
+
+**Free Courses:**
+- [Machine Learning Crash Course - Google](https://developers.google.com/machine-learning/crash-course) - Free comprehensive course
+- [Introduction to Machine Learning - MIT](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) - Free MIT course
+- [Machine Learning (Coursera - Andrew Ng)](https://www.coursera.org/learn/machine-learning) - Free audit available
+- [Machine Learning with Python (IBM Coursera)](https://www.coursera.org/learn/machine-learning-with-python) - Free audit available
+
+**Tutorials:**
+- [Scikit-learn Tutorial](https://scikit-learn.org/stable/tutorial/index.html)
+- [Machine Learning Tutorial (W3Schools)](https://www.w3schools.com/python/python_ml_getting_started.asp)
+- [ML Basics (Kaggle Learn)](https://www.kaggle.com/learn/intro-to-machine-learning) - Free micro-course
+
+**Video Tutorials:**
+- [Machine Learning Course (StatQuest)](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF)
+- [Machine Learning Explained (3Blue1Brown)](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
+
+**Books (Free):**
+- [Introduction to Statistical Learning (Free PDF)](https://www.statlearning.com/) - Free comprehensive textbook
+- [Hands-On Machine Learning (O'Reilly)](https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/) - Check library access
+- [Pattern Recognition and Machine Learning (Bishop)](https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf) - Advanced but comprehensive
+
+**Interactive Learning:**
+- [Kaggle Learn - Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) - Free hands-on course
+- [Google's Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) - Free with exercises
+- [Fast.ai Practical Deep Learning](https://www.fast.ai/) - Free practical ML course
+
+**Tools and Platforms:**
+- [Scikit-learn Algorithm Cheat Sheet](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) - Visual algorithm selection guide
+- [Google Colab](https://colab.research.google.com/) - Free Jupyter notebooks in the cloud
+- [Kaggle Notebooks](https://www.kaggle.com/code) - Free ML environment with datasets
+
+---
+
+**Previous Module:** [01-python-for-data-science](../01-python-for-data-science/README.md)  
+**Next Module:** [03-supervised-learning-regression](../03-supervised-learning-regression/README.md)
+
